@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@theme {
+  /* Neutrals — base marine */
+  --color-ink: #16283f;
+  --color-ink-2: #1f3a5f;
+  --color-ink-3: #2a4d78;
+  --color-paper: #f5f7fa;
+  --color-surface: #ffffff;
+  --color-border: #e4e9f0;
+  --color-border-strong: #d0d8e4;
+  --color-muted: #667691;
+  --color-muted-2: #94a0b5;
+
+  /* Brand marine + accent or (charte MediGroupe) */
+  --color-brand: #1f3a5f;
+  --color-brand-600: #16283f;
+  --color-brand-50: #eaf0f7;
+  --color-accent: #b8860b;
+  --color-accent-600: #9c710a;
+  --color-accent-50: #f8f1dc;
+  --color-pos: #1a9d63;
+  --color-pos-50: #e5f4ec;
+  --color-neg: #d64545;
+  --color-neg-50: #fbeaea;
+  --color-warn: #d98b0b;
+  --color-warn-50: #fbf0dd;
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+
+  --radius-xl: 16px;
+  --radius-2xl: 20px;
+
+  --shadow-card: 0 1px 2px rgba(16, 24, 40, 0.04),
+    0 1px 3px rgba(16, 24, 40, 0.06);
+  --shadow-lift: 0 8px 24px -6px rgba(16, 24, 40, 0.12),
+    0 2px 6px -2px rgba(16, 24, 40, 0.08);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Tabular figures everywhere numbers matter */
+.nums {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+/* Thin scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-border-strong) transparent;
+}
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-thumb {
+  background: var(--color-border-strong);
+  border-radius: 8px;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.fade-up {
+  animation: fade-up 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+.shimmer {
+  position: relative;
+  overflow: hidden;
+}
+.shimmer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.6),
+    transparent
+  );
+  animation: shimmer 1.4s infinite;
+}
