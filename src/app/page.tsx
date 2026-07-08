@@ -68,6 +68,18 @@ const APPS: App[] = [
     href: "/cockpit",
     status: "live",
   },
+  {
+    letter: "5",
+    color: NAVY,
+    name: "Agent Trésorerie",
+    tag: "Trésorerie × IA",
+    ia: true,
+    pitch:
+      "Un agent de pilotage de trésorerie : projection du cash mois par mois, runway et point de rupture, leviers de BFR (DSO, DPO), économies et financement. L'IA rédige la lecture de trésorerie à partir d'agrégats anonymes.",
+    bullets: ["Runway & rupture", "Leviers BFR", "Simulation live", "Lecture IA"],
+    href: "/tresorerie",
+    status: "live",
+  },
 ];
 
 const ROLES = ["Contrôle de gestion", "Finance Business Partner", "Data Analyst", "IA appliquée"];
@@ -121,10 +133,10 @@ export default function Home() {
             <span className="text-accent-600">de la donnée à la décision.</span>
           </h1>
           <p className="fade-up mt-5 max-w-2xl text-[16px] leading-relaxed text-muted" style={{ animationDelay: "80ms" }}>
-            Quatre applications de contrôle de gestion sur un réseau fictif de soins,
+            Cinq applications de contrôle de gestion sur un réseau fictif de soins,
             MediGroupe Santé. Elles partagent une seule base de données et racontent la
             même histoire : détecter les centres qui dérivent, expliquer les écarts,
-            projeter l&apos;atterrissage. Deux d&apos;entre elles s&apos;appuient sur l&apos;IA,
+            projeter l&apos;atterrissage et piloter la trésorerie. Trois d&apos;entre elles s&apos;appuient sur l&apos;IA,
             avec une architecture de sécurité pensée pour la donnée sensible.
           </p>
           <div className="fade-up mt-7 flex flex-wrap items-center gap-3" style={{ animationDelay: "120ms" }}>
@@ -142,11 +154,43 @@ export default function Home() {
         </div>
       </section>
 
+      {/* À propos de moi */}
+      <section className="border-b border-border bg-surface">
+        <div className="mx-auto max-w-[1080px] px-5 py-12">
+          <div className="grid gap-6 md:grid-cols-[auto_1fr] md:items-start">
+            <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-ink text-[22px] font-bold text-white">RN</div>
+            <div>
+              <h2 className="text-[20px] font-semibold tracking-tight text-ink">À propos de moi</h2>
+              <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-muted">
+                Je m&apos;appelle <strong className="text-ink">Roseline Ngom</strong>. Contrôleuse de gestion et
+                Finance Business Partner avec près de 10 ans d&apos;expérience en groupes internationaux, j&apos;ai
+                choisi d&apos;aller plus loin en développant des outils d&apos;aide à la décision qui automatisent le
+                reporting et intègrent l&apos;intelligence artificielle.
+              </p>
+              <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-muted">
+                <strong className="text-ink">L&apos;objectif de ces démos</strong> : montrer concrètement, et pas
+                seulement sur un CV, comment je pilote la performance financière et comment j&apos;utilise l&apos;IA
+                pour moderniser la fonction Finance. Les cinq applications ci-dessous sont pleinement
+                interactives et reposent sur des données 100 % fictives.
+              </p>
+              <div className="mt-4 flex flex-wrap gap-2 text-[13px]">
+                {["Contrôle de gestion", "FP&A / Business partnering", "IA appliquée à la finance", "Automatisation des reportings"].map((t) => (
+                  <span key={t} className="rounded-lg bg-paper px-3 py-1 font-medium text-ink/70">{t}</span>
+                ))}
+              </div>
+              <a href="mailto:roselinediouma@gmail.com" className="mt-4 inline-block text-[13px] font-medium text-brand hover:underline">
+                roselinediouma@gmail.com
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Apps */}
       <section className="mx-auto max-w-[1080px] px-5 py-14">
         <div className="mb-6 flex items-baseline justify-between">
           <h2 className="text-[20px] font-semibold tracking-tight">Les applications</h2>
-          <span className="text-[13px] text-muted">Une base commune, quatre usages</span>
+          <span className="text-[13px] text-muted">Une base commune, cinq usages</span>
         </div>
         <div className="grid gap-5 sm:grid-cols-2">
           {APPS.map((a, i) => (

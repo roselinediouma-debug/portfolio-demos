@@ -39,7 +39,7 @@ export default function AProposPage() {
           MediGroupe Santé, un terrain de jeu réaliste
         </h1>
         <p className="mt-3 text-[15px] leading-relaxed text-muted">
-          Ces quatre applications démontrent le pilotage financier d&apos;un réseau de
+          Ces cinq applications démontrent le pilotage financier d&apos;un réseau de
           soins multi-sites. Elles partagent une seule base de données et une même
           histoire, pour montrer une chaîne complète : de la donnée brute jusqu&apos;à la
           décision.
@@ -57,7 +57,7 @@ export default function AProposPage() {
 
         <Section title="La solution">
           <p>
-            Quatre outils complémentaires sur une base commune de{" "}
+            Cinq outils complémentaires sur une base commune de{" "}
             <strong className="text-ink">{CENTRES.length} centres</strong> répartis sur{" "}
             <strong className="text-ink">{REGIONS.length} régions</strong>, avec{" "}
             <strong className="text-ink">{MONTHS.length} mois</strong> de données budget
@@ -68,6 +68,7 @@ export default function AProposPage() {
             <li><strong className="text-ink">Business Review Generator</strong> : la note de synthèse mensuelle rédigée par l&apos;IA.</li>
             <li><strong className="text-ink">AI Financial Assistant</strong> : interroger les indicateurs en langage naturel.</li>
             <li><strong className="text-ink">Performance Cockpit</strong> : suivi budgétaire et projection d&apos;atterrissage.</li>
+            <li><strong className="text-ink">Agent Trésorerie</strong> : projection du cash, runway et leviers de BFR, avec lecture rédigée par l&apos;IA.</li>
           </ul>
         </Section>
 

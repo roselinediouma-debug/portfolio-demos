@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Portfolio Finance & IA — Roseline Ngom",
   description:
-    "Quatre démos de pilotage financier pour un réseau de santé fictif (MediGroupe Santé) : dashboard, business review IA, assistant IA et cockpit d'atterrissage.",
+    "Cinq démos de pilotage financier pour un réseau de santé fictif (MediGroupe Santé) : dashboard, business review IA, assistant IA, cockpit d'atterrissage et agent trésorerie.",
 };
 
 export default function RootLayout({
