@@ -178,9 +178,6 @@ export default function Home() {
                   <span key={t} className="rounded-lg bg-paper px-3 py-1 font-medium text-ink/70">{t}</span>
                 ))}
               </div>
-              <a href="mailto:roselinediouma@gmail.com" className="mt-4 inline-block text-[13px] font-medium text-brand hover:underline">
-                roselinediouma@gmail.com
-              </a>
             </div>
           </div>
         </div>
